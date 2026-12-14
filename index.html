@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOLEN Acoustics — Flagship Wireless Headphones &amp; Luxury Audio</title>
+  <meta name="description" content="Discover SOLEN AUREA flagship over-ear adaptive ANC headphones crafted from anodized aluminium, titanium drivers, and supple lambskin leather." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%230B0A09'/%3E%3Cpolygon points='18,5 30,12 30,24 18,31 6,24 6,12' fill='none' stroke='%23F4EFE6' stroke-width='2.2'/%3E%3Ccircle cx='18' cy='18' r='5' fill='none' stroke='%23D9B27C' stroke-width='2.2'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ====================================================================
+       SITE HEADER
+       ==================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <button class="icon-btn" id="btn-open-menu" aria-label="Open navigation menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <div class="currency-wrap">
+          <button class="currency-trigger" id="btn-currency" aria-haspopup="listbox" aria-expanded="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+            </svg>
+            <span id="currency-label">Europe (EUR €)</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+          <div class="currency-menu" id="currency-menu" role="listbox">
+            <button class="currency-opt is-active" data-currency="EUR"><span>Europe</span><span>EUR €</span></button>
+            <button class="currency-opt" data-currency="USD"><span>United States</span><span>USD $</span></button>
+            <button class="currency-opt" data-currency="GBP"><span>United Kingdom</span><span>GBP £</span></button>
+            <button class="currency-opt" data-currency="JPY"><span>Japan</span><span>JPY ¥</span></button>
+          </div>
+        </div>
+      </div>
+
+      <button class="brand-logo" id="btn-brand-home" aria-label="SOLEN Home">
+        <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <polygon points="18,3 32,11 32,25 18,33 4,25 4,11" stroke="#F4EFE6" stroke-width="2.2" />
+          <circle cx="18" cy="18" r="5.5" stroke="#D9B27C" stroke-width="2.2" />
+          <line x1="18" y1="7" x2="18" y2="12.5" stroke="#F4EFE6" stroke-width="2" />
+          <line x1="18" y1="23.5" x2="18" y2="29" stroke="#F4EFE6" stroke-width="2" />
+        </svg>
+        <span class="brand-wordmark">SOLEN</span>
+      </button>
+
+      <div class="header-right">
+        <div class="header-search" id="header-search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" opacity="0.7">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="16.5" y1="16.5" x2="21" y2="21" />
+          </svg>
+          <input type="search" id="search-input" placeholder="Search" autocomplete="off" aria-label="Search store" />
+          <button type="button" id="btn-voice-hint" aria-label="Search tips" style="opacity:0.65;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="9" y="3" width="6" height="11" rx="3" />
+              <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
+            </svg>
+          </button>
+
+          <div class="search-dropdown" id="search-dropdown" aria-live="polite">
+            <div>
+              <div class="search-col-title">Suggestions</div>
+              <div id="search-suggestions"></div>
+            </div>
+            <div>
+              <div class="search-col-title">Products</div>
+              <div id="search-products"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile Search Button -->
+        <button class="icon-btn mobile-search-btn" id="btn-mobile-search" aria-label="Search products">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="16.5" y1="16.5" x2="21" y2="21" />
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="btn-account" aria-label="Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4.5 20a7.5 7.5 0 0 1 15 0" />
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="btn-open-cart" aria-label="Open cart">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <circle cx="9" cy="20" r="1.4" />
+            <circle cx="18" cy="20" r="1.4" />
+            <path d="M2.5 3.5h3l2.4 11.5h10.8l2-8.5H6.4" />
+          </svg>
+          <span class="cart-badge is-empty" id="cart-count-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Search Sheet -->
+  <aside class="mobile-search-sheet" id="mobile-search-sheet" aria-label="Mobile search">
+    <div class="mobile-search-bar">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" opacity="0.7">
+        <circle cx="11" cy="11" r="7" />
+        <line x1="16.5" y1="16.5" x2="21" y2="21" />
+      </svg>
+      <input type="search" id="mobile-search-input" placeholder="Search SOLEN headphones &amp; accessories..." autocomplete="off" aria-label="Search store" />
+      <button class="close-x-btn icon-btn" id="btn-close-mobile-search" aria-label="Close search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div id="mobile-search-results"></div>
+  </aside>
+
+  <!-- Fixed Left Social Rail & Vertical Newsletter Pill (Desktop >= 1025px) -->
+  <aside class="fixed-left-rail" aria-label="Social links and newsletter">
+    <a class="rail-social" href="#footer" aria-label="Facebook">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H7v3h3v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg>
+    </a>
+    <a class="rail-social" href="#footer" aria-label="X">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 3h3.3l-7.2 8.2L22.8 21h-6.6l-5.2-6.8L5 21H1.7l7.7-8.8L1.2 3H8l4.7 6.2L18.2 3z"/></svg>
+    </a>
+    <a class="rail-social" href="#footer" aria-label="Instagram">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+    </a>
+    <a class="rail-social" href="#footer" aria-label="YouTube">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><polygon points="10,9.5 16,12 10,14.5" fill="currentColor" stroke="none"/></svg>
+    </a>
+    <button class="rail-newsletter-pill" id="btn-rail-newsletter">Newsletter</button>
+  </aside>
+
+  <!-- Page Shell shifts smoothly on desktop drawers -->
+  <div class="page-shell" id="page-shell">
+
+    <!-- ====================================================================
+         VIEW 1: HOME PAGE
+         ==================================================================== -->
+    <main id="view-home" class="view-page is-active">
+
+      <!-- Section 0: 4-Chapter Lerped Scroll-Driven Orbit Hero -->
+      <section class="orbit-hero" id="orbit-hero" aria-label="Solen Aurea interactive scroll showcase">
+        <div class="orbit-sticky">
+          <canvas class="orbit-canvas" id="orbit-canvas" aria-hidden="true"></canvas>
+
+          <div class="orbit-chapters-layer">
+            <div class="orbit-card is-active" data-pos="left-mid" data-orbit-card="0">
+              <div class="orbit-card-inner">
+                <div class="orbit-card-eyebrow">SOLEN AUREA</div>
+                <h2 class="orbit-card-title"><span class="gold-highlight-text">CRAFTED FOR</span><br/>THE SENSES</h2>
+              </div>
+            </div>
+
+            <div class="orbit-card" data-pos="right-low" data-orbit-card="1">
+              <div class="orbit-card-inner">
+                <div class="orbit-card-eyebrow">ADAPTIVE ANC</div>
+                <h2 class="orbit-card-title">PUT THE WORLD<br/>ON PAUSE</h2>
+                <p class="orbit-card-sub">Five levels of noise cancellation, tuned to where you are.</p>
+              </div>
+            </div>
+
+            <div class="orbit-card" data-pos="left-low" data-orbit-card="2">
+              <div class="orbit-card-inner">
+                <div class="orbit-card-eyebrow">38-HOUR BATTERY</div>
+                <h2 class="orbit-card-title">ONE CHARGE.<br/>DAYS OF PLAY.</h2>
+              </div>
+            </div>
+
+            <div class="orbit-card" data-pos="center" data-orbit-card="3">
+              <div class="orbit-card-inner">
+                <div class="orbit-card-eyebrow">FLAGSHIP ACOUSTICS</div>
+                <h2 class="orbit-card-title">HEAR IT FOR YOURSELF</h2>
+                <button class="btn btn-gold" data-action="scroll-featured"><span>Explore Aurea</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="orbit-dots" id="orbit-dots" aria-label="Hero scroll chapters">
+            <button class="orbit-dot is-active" data-orbit-step="0" aria-label="Chapter 1: Crafted for the Senses"></button>
+            <button class="orbit-dot" data-orbit-step="1" aria-label="Chapter 2: Adaptive ANC"></button>
+            <button class="orbit-dot" data-orbit-step="2" aria-label="Chapter 3: 38-Hour Battery"></button>
+            <button class="orbit-dot" data-orbit-step="3" aria-label="Chapter 4: Hear It For Yourself"></button>
+          </div>
+
+          <div class="scroll-cue" id="orbit-scroll-cue" aria-hidden="true">
+            <span>Scroll to explore</span>
+            <span class="scroll-cue-track"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Editorial Macro Hero Banner -->
+      <section class="editorial-hero" id="editorial-hero" aria-label="Flagship editorial feature">
+        <div class="editorial-hero-bg" id="editorial-hero-bg">
+          <img src="assets/hero-macro.jpg" alt="Macro brushed aluminium earcup of SOLEN AUREA" fetchpriority="high" decoding="async" />
+        </div>
+        <div class="container">
+          <div class="editorial-hero-content">
+            <div class="eyebrow block-anim" style="--anim-delay: 0s;">AUREA · ADAPTIVE ANC</div>
+            <h1 class="block-anim" style="--anim-delay: 0.08s;">HEAR EVERYTHING.<br/>FEEL NOTHING.</h1>
+            <p class="block-anim" style="--anim-delay: 0.16s;">Thirty-eight hours of five-level adaptive noise cancelling in brushed aluminium, titanium, and top-grain lambskin.</p>
+            <div class="editorial-actions">
+              <button class="btn btn-gold block-anim" style="--anim-delay: 0.24s;" data-action="quick-buy-aurea" id="btn-hero-shop">
+                <span>Shop Aurea · <span data-price-eur="899">€899</span></span>
+              </button>
+              <button class="btn btn-outline block-anim" style="--anim-delay: 0.32s;" data-action="open-pdp" data-product="aurea">
+                <span>See the Aurea</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Bento Grid -->
+      <section class="section-pad" aria-labelledby="bento-title">
+        <div class="container">
+          <div class="bento-header">
+            <div class="eyebrow block-anim" style="--anim-delay: 0s;">SOLEN AUREA</div>
+            <h2 class="section-heading block-anim" style="--anim-delay: 0.08s;" id="bento-title">BUILT AROUND THE EAR</h2>
+          </div>
+
+          <div class="bento-top-row">
+            <article class="bento-card bento-cream block-anim">
+              <div>
+                <div class="eyebrow" style="color:var(--text-dark-muted);">AUREA</div>
+                <h3>MASTERFUL,<br/>MESMERISING.</h3>
+                <p>Adjustable five-stage noise cancelling and grab-and-go precision. Brushed aluminium, custom titanium drivers, and lambskin leather tuned across 20–22,000 Hz.</p>
+                <button class="btn btn-dark" data-action="open-pdp" data-product="aurea"><span>Shop Aurea</span></button>
+              </div>
+              <div>
+                <div class="bento-divider"></div>
+                <div class="bento-mini-specs">
+                  <div class="bento-mini-spec"><span>Battery</span><strong>Up to 38 hours</strong></div>
+                  <div class="bento-mini-spec"><span>Connectivity</span><strong>Bluetooth 5.3</strong></div>
+                  <div class="bento-mini-spec"><span>Noise Cancelling</span><strong>Adaptive ANC</strong></div>
+                  <div class="bento-mini-spec"><span>Fit</span><strong>Over-ear</strong></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="bento-card bento-lifestyle block-anim" style="--anim-delay:0.08s;">
+              <img src="assets/bento-lifestyle.jpg" alt="SOLEN AUREA dramatic editorial lighting" loading="lazy" decoding="async" />
+              <div class="bento-lifestyle-body">
+                <div class="eyebrow">BATTERY</div>
+                <h3>THIRTY-EIGHT HOURS,<br/>ONE CHARGE.</h3>
+                <button class="btn btn-outline" data-action="open-pdp" data-product="aurea"><span>See the Aurea</span></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="bento-bottom-row">
+            <div class="bento-card bento-photo block-anim" style="--anim-delay:0.06s;">
+              <canvas id="turntable-canvas" aria-label="SOLEN AUREA continuous studio turntable loop"></canvas>
+            </div>
+
+            <div class="bento-card bento-gold-stat block-anim" style="--anim-delay:0.12s;" id="bento-counter-card">
+              <div class="jumbo-clip">
+                <div class="bento-gold-number"><span id="battery-counter">38</span>h</div>
+              </div>
+              <p class="bento-gold-caption">Bluetooth and adaptive ANC on, one charge</p>
+            </div>
+
+            <div class="bento-card bento-photo zoom-media block-anim" style="--anim-delay:0.18s;">
+              <img src="assets/detail-craft.jpg" alt="Lambskin leather cushion and brushed champagne aluminium yoke" loading="lazy" decoding="async" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Featured Product Split -->
+      <section class="section-pad" id="featured-product-section" aria-labelledby="featured-prod-title">
+        <div class="container">
+          <div class="product-split">
+            <div class="block-anim">
+              <div class="product-gallery-stage" id="home-fp-stage">
+                <img src="assets/aurea-black.jpg" alt="SOLEN AUREA in Obsidian Black" id="home-fp-img" loading="lazy" decoding="async" />
+                <div class="gallery-nav-pill" aria-label="Product gallery navigation">
+                  <button class="gallery-nav-btn" id="home-fp-prev" aria-label="Previous image">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                  </button>
+                  <span class="gallery-nav-sep"></span>
+                  <button class="gallery-nav-btn" id="home-fp-next" aria-label="Next image">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-info-col block-anim" style="--anim-delay:0.1s;">
+              <div class="product-vendor">SOLEN FLAGSHIP</div>
+              <h2 class="product-title" id="featured-prod-title">SOLEN AUREA</h2>
+              <p class="product-subtitle">Ultimate over-ear adaptive ANC headphones</p>
+              <div class="product-price" data-price-eur="899" id="home-fp-price">€899,00</div>
+
+              <div class="swatch-label">COLOR: <strong id="home-fp-color-name">OBSIDIAN BLACK</strong></div>
+              <div class="swatch-row" id="home-fp-swatches"></div>
+
+              <ul class="trust-list">
+                <li class="trust-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="9 14 4 9 9 4"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></svg>
+                  <span>30-day home audition &amp; free returns</span>
+                </li>
+                <li class="trust-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12v8H4v-8"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/></svg>
+                  <span>Complimentary architectural gift wrapping</span>
+                </li>
+                <li class="trust-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  <span>3-year international hardware warranty</span>
+                </li>
+              </ul>
+
+              <div class="stock-urgency">
+                <div class="stock-urgency-text">HURRY, ONLY 7 ITEMS LEFT IN STOCK!</div>
+                <div class="stock-bar-track"><div class="stock-bar-fill"></div></div>
+              </div>
+
+              <div class="product-cta-stack">
+                <button class="btn btn-outline btn-full" id="home-fp-add"><span>Add to Cart</span></button>
+                <button class="btn btn-gold btn-full" id="home-fp-buy"><span>Buy It Now</span></button>
+              </div>
+
+              <button class="product-share-btn" data-action="share-product">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+                <span>Share</span>
+              </button>
+
+              <div class="payment-trust-row" aria-label="Accepted payment methods">
+                <span class="pay-chip">Stripe</span>
+                <span class="pay-chip">256-Bit SSL</span>
+                <span class="pay-chip">Apple Pay</span>
+                <span class="pay-chip">PayPal</span>
+                <span class="pay-chip">Visa</span>
+                <span class="pay-chip">Mastercard</span>
+                <span class="pay-chip">Amex</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Bold Statement -->
+      <section class="statement-section" id="statement-section" aria-label="Brand philosophy">
+        <div class="container">
+          <p class="statement-display">
+            <span class="statement-line-lg">
+              <span class="statement-word" style="--i:0;">FIVE</span>
+              <span class="statement-word" style="--i:1;">LEVELS</span>
+              <span class="statement-word" style="--i:2;">OF</span>
+              <span class="statement-word" style="--i:3;">SILENCE.</span>
+            </span>
+            <span class="statement-line-md">
+              <span class="statement-word" style="--i:4;">THIRTY-EIGHT</span>
+              <span class="statement-word" style="--i:5;">HOURS</span>
+              <span class="statement-word" style="--i:6;">OF</span>
+              <span class="statement-word" style="--i:7;">SOUND.</span>
+            </span>
+            <span class="statement-line-lg">
+              <span class="statement-word" style="--i:8;">BUILT</span>
+              <span class="statement-word" style="--i:9;">FOR</span>
+              <span class="statement-word" style="--i:10;">THE</span>
+              <span class="statement-word" style="--i:11;"><em class="statement-marker">SENSES</em>.</span>
+            </span>
+          </p>
+        </div>
+      </section>
+
+      <!-- Section 5: Dual-Scroll Tech Specs (Paired inline photos on mobile, sticky vertical wipe on desktop) -->
+      <section class="section-pad specs-section" id="tech-specs-section" aria-labelledby="specs-title">
+        <div class="container">
+          <h2 class="section-heading block-anim" id="specs-title">TECH SPECS</h2>
+
+          <div class="specs-shell" id="specs-shell">
+            <div class="specs-left">
+              <div class="spec-group" data-spec-idx="0">
+                <div class="spec-mobile-media"><img src="assets/aurea-gold.jpg" alt="Included in the box" loading="lazy" decoding="async" /></div>
+                <h3>Included In The Box</h3>
+                <dl>
+                  <div class="spec-row"><dt>Hardware</dt><dd>SOLEN AUREA Over-Ear Headphones, Machined Aluminium Hardcase</dd></div>
+                  <div class="spec-row"><dt>Cables &amp; Adaptors</dt><dd>1.25 m woven USB-C to USB-C charging cable, 3.5 mm OFC studio audio cable, dual-pin flight adaptor</dd></div>
+                  <div class="spec-row"><dt>Care &amp; Documentation</dt><dd>Microfibre polishing cloth, quick start guide, serialized warranty certificate</dd></div>
+                </dl>
+              </div>
+
+              <div class="spec-group" data-spec-idx="1">
+                <div class="spec-mobile-media"><img src="assets/detail-earcup.jpg" alt="Acoustic architecture" loading="lazy" decoding="async" /></div>
+                <h3>Sounding</h3>
+                <dl>
+                  <div class="spec-row"><dt>Driver Unit</dt><dd>40 mm custom electro-dynamic titanium driver with neodymium magnets</dd></div>
+                  <div class="spec-row"><dt>Frequency Range</dt><dd>20 – 22,000 Hz studio-flat reference curve</dd></div>
+                  <div class="spec-row"><dt>Noise Cancellation</dt><dd>Five-level Adaptive Active Noise Cancelling + Transparent Acoustic Mode</dd></div>
+                  <div class="spec-row"><dt>Customizable Sound EQ</dt><dd>5 reference profiles &amp; full parametric tuning via the SOLEN Studio App</dd></div>
+                </dl>
+              </div>
+
+              <div class="spec-group" data-spec-idx="2">
+                <div class="spec-mobile-media"><img src="assets/detail-craft.jpg" alt="Materials and design" loading="lazy" decoding="async" /></div>
+                <h3>Design</h3>
+                <dl>
+                  <div class="spec-row"><dt>Materials</dt><dd>Bead-blasted anodized aluminium, brushed titanium yoke, top-grain lambskin leather, slow-rebound memory foam</dd></div>
+                  <div class="spec-row"><dt>Dimensions (mm)</dt><dd>185 W × 165 H × 80 D (flat-folding travel geometry)</dd></div>
+                  <div class="spec-row"><dt>Weight</dt><dd>220 g (excluding travel case)</dd></div>
+                  <div class="spec-row"><dt>Cushion Mounting</dt><dd>Tool-free magnetic snap-fit replaceable ear cushions</dd></div>
+                </dl>
+              </div>
+
+              <div class="spec-group" data-spec-idx="3">
+                <div class="spec-mobile-media"><img src="assets/bento-lifestyle.jpg" alt="Battery endurance" loading="lazy" decoding="async" /></div>
+                <h3>Battery</h3>
+                <dl>
+                  <div class="spec-row"><dt>Playback Time</dt><dd>Up to 38 hours with Bluetooth &amp; Adaptive ANC enabled; up to 50 hours with Bluetooth only</dd></div>
+                  <div class="spec-row"><dt>Charging Speed</dt><dd>Full USB-C charge in 2 hours; 15-minute rapid charge yields 4 hours of playback</dd></div>
+                  <div class="spec-row"><dt>Cell Capacity</dt><dd>1,110 mAh high-density lithium-ion cell with thermal protection</dd></div>
+                </dl>
+              </div>
+
+              <div class="spec-group" data-spec-idx="4">
+                <div class="spec-mobile-media"><img src="assets/aurea-black.jpg" alt="Bluetooth 5.3 connectivity" loading="lazy" decoding="async" /></div>
+                <h3>Connectivity</h3>
+                <dl>
+                  <div class="spec-row"><dt>Wireless Standard</dt><dd>Bluetooth 5.3 with dual-device Multipoint seamless switching</dd></div>
+                  <div class="spec-row"><dt>Audio Codecs</dt><dd>aptX™ Adaptive, AAC, SBC, plus lossless 24-bit / 96 kHz USB-C DAC mode</dd></div>
+                  <div class="spec-row"><dt>Voice Array</dt><dd>4 MEMS beamforming microphones for crisp vocal isolation on calls</dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div class="specs-right">
+              <div class="specs-viewport">
+                <div class="specs-slide-stack" id="specs-slide-stack">
+                  <div class="specs-slide-layer" data-layer-idx="0">
+                    <img src="assets/aurea-gold.jpg" alt="Included in the box" loading="lazy" decoding="async" />
+                    <span class="specs-slide-badge">01 · INCLUDED IN THE BOX</span>
+                  </div>
+                  <div class="specs-slide-layer" data-layer-idx="1">
+                    <img src="assets/detail-earcup.jpg" alt="Acoustic architecture" loading="lazy" decoding="async" />
+                    <span class="specs-slide-badge">02 · SOUNDING &amp; ACOUSTICS</span>
+                  </div>
+                  <div class="specs-slide-layer" data-layer-idx="2">
+                    <img src="assets/detail-craft.jpg" alt="Materials and craftsmanship" loading="lazy" decoding="async" />
+                    <span class="specs-slide-badge">03 · DESIGN &amp; MATERIALS</span>
+                  </div>
+                  <div class="specs-slide-layer" data-layer-idx="3">
+                    <img src="assets/bento-lifestyle.jpg" alt="38-hour battery endurance" loading="lazy" decoding="async" />
+                    <span class="specs-slide-badge">04 · BATTERY ENDURANCE</span>
+                  </div>
+                  <div class="specs-slide-layer" data-layer-idx="4">
+                    <img src="assets/aurea-black.jpg" alt="Bluetooth 5.3 connectivity" loading="lazy" decoding="async" />
+                    <span class="specs-slide-badge">05 · CONNECTIVITY</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Comparison Table -->
+      <section class="section-pad compare-section" aria-labelledby="compare-title">
+        <div class="container">
+          <h2 class="section-heading block-anim" id="compare-title">COMPARE OUR TOPS</h2>
+          <div class="mobile-scroll-hint" aria-hidden="true">← Swipe horizontally to compare all 3 models →</div>
+
+          <div class="compare-card block-anim">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>
+                    <div class="compare-head">
+                      <div class="compare-thumb"><img src="assets/vera-studio.jpg" alt="SOLEN VERA studio headphones" loading="lazy" decoding="async" /></div>
+                      <h3 class="compare-name">SOLEN VERA</h3>
+                      <div class="compare-price" data-price-eur="649">€649,00</div>
+                      <button class="btn btn-outline-gold btn-full" data-action="open-pdp" data-product="vera"><span>Shop</span></button>
+                    </div>
+                  </th>
+                  <th class="compare-col-featured">
+                    <div class="compare-head">
+                      <span class="compare-badge">Best Seller</span>
+                      <div class="compare-thumb"><img src="assets/aurea-black.jpg" alt="SOLEN AUREA flagship headphones" loading="lazy" decoding="async" /></div>
+                      <h3 class="compare-name">SOLEN AUREA</h3>
+                      <div class="compare-price" data-price-eur="899">€899,00</div>
+                      <button class="btn btn-gold btn-full" data-action="open-pdp" data-product="aurea"><span>Shop</span></button>
+                    </div>
+                  </th>
+                  <th>
+                    <div class="compare-head">
+                      <div class="compare-thumb"><img src="assets/lira-studio.jpg" alt="SOLEN LIRA travel headphones" loading="lazy" decoding="async" /></div>
+                      <h3 class="compare-name">SOLEN LIRA</h3>
+                      <div class="compare-price" data-price-eur="499">€499,00</div>
+                      <button class="btn btn-outline-gold btn-full" data-action="open-pdp" data-product="lira"><span>Shop</span></button>
+                    </div>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="compare-cell"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="18" height="10" rx="2"/><line x1="22" y1="11" x2="22" y2="13"/></svg><strong>40 hours · 28 hours (ANC)</strong></div></td>
+                  <td class="compare-cell compare-col-featured"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="18" height="10" rx="2"/><line x1="22" y1="11" x2="22" y2="13"/></svg><strong>38 hours (Adaptive ANC on)</strong></div></td>
+                  <td class="compare-cell"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="18" height="10" rx="2"/><line x1="22" y1="11" x2="22" y2="13"/></svg><strong>30 hours</strong></div></td>
+                </tr>
+                <tr>
+                  <td class="compare-cell"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="6.5 6.5 17.5 17.5 12 22 12 2 17.5 6.5 6.5 17.5"/></svg><strong>5.3</strong><span>Ultra-low latency studio mode</span></div></td>
+                  <td class="compare-cell compare-col-featured"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="6.5 6.5 17.5 17.5 12 22 12 2 17.5 6.5 6.5 17.5"/></svg><strong>5.3 + USB-C DAC</strong><span>Lossless 24-bit &amp; Multipoint</span></div></td>
+                  <td class="compare-cell"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="6.5 6.5 17.5 17.5 12 22 12 2 17.5 6.5 6.5 17.5"/></svg><strong>5.2</strong><span>Reliable everyday wireless range</span></div></td>
+                </tr>
+                <tr>
+                  <td class="compare-cell"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><strong>1.5 hours</strong><span>Fast-charging via USB-C</span></div></td>
+                  <td class="compare-cell compare-col-featured"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><strong>2 hours</strong><span>15 mins charge = 4 hrs play</span></div></td>
+                  <td class="compare-cell"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><strong>1 hour</strong><span>Ideal for quick travel top-ups</span></div></td>
+                </tr>
+                <tr>
+                  <td class="compare-cell"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><strong>Hybrid ANC</strong></div></td>
+                  <td class="compare-cell compare-col-featured"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><strong>5-Stage Adaptive ANC</strong></div></td>
+                  <td class="compare-cell"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><strong>Active NC</strong></div></td>
+                </tr>
+                <tr>
+                  <td class="compare-cell"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 20h12l-2-11H8L6 20z"/><circle cx="12" cy="6" r="3"/></svg><strong>250 g</strong></div></td>
+                  <td class="compare-cell compare-col-featured"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 20h12l-2-11H8L6 20z"/><circle cx="12" cy="6" r="3"/></svg><strong>220 g</strong></div></td>
+                  <td class="compare-cell"><div class="compare-cell-inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 20h12l-2-11H8L6 20z"/><circle cx="12" cy="6" r="3"/></svg><strong>180 g</strong></div></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Full-Width Gold Spec Strip -->
+      <section class="gold-strip" aria-label="Aurea key numbers">
+        <div class="container">
+          <div class="gold-strip-eyebrow block-anim">AUREA IN NUMBERS</div>
+          <div class="gold-strip-grid">
+            <div class="gold-metric block-anim" style="--anim-delay:0s;">
+              <div class="gold-metric-label">Battery</div>
+              <div class="gold-metric-value">38 h</div>
+            </div>
+            <div class="gold-metric block-anim" style="--anim-delay:0.08s;">
+              <div class="gold-metric-label">Bluetooth</div>
+              <div class="gold-metric-value">5.3</div>
+            </div>
+            <div class="gold-metric block-anim" style="--anim-delay:0.16s;">
+              <div class="gold-metric-label">Range</div>
+              <div class="gold-metric-value">20 Hz–22 kHz</div>
+            </div>
+            <div class="gold-metric block-anim" style="--anim-delay:0.24s;">
+              <div class="gold-metric-label">Noise Cancelling</div>
+              <div class="gold-metric-value">Adaptive</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 8: Interactive Tab Collage -->
+      <section class="section-pad" aria-labelledby="why-title">
+        <div class="container">
+          <h2 class="section-heading block-anim" id="why-title">WHY SOLEN AUREA</h2>
+
+          <div class="tab-collage block-anim">
+            <div class="tab-collage-left">
+              <div class="tab-triggers" id="why-tab-triggers" role="tablist">
+                <button class="tab-trigger is-active" role="tab" aria-selected="true" data-tab-idx="0">CRAFTED FOR THE SENSES</button>
+                <button class="tab-trigger" role="tab" aria-selected="false" data-tab-idx="1">LESS EFFORT. MORE EMOTION.</button>
+                <button class="tab-trigger" role="tab" aria-selected="false" data-tab-idx="2">STANDOUT ACCESSORIES</button>
+                <button class="tab-trigger" role="tab" aria-selected="false" data-tab-idx="3">MUSIC AT YOUR FINGERTIPS</button>
+                <button class="tab-trigger" role="tab" aria-selected="false" data-tab-idx="4">FIDELITY THAT FLEXES</button>
+                <button class="tab-trigger" role="tab" aria-selected="false" data-tab-idx="5">ALMOST-UNREAL COMFORT</button>
+              </div>
+              <p class="tab-copy" id="why-tab-copy"></p>
+            </div>
+            <div class="tab-collage-right">
+              <img src="assets/studio-dark.jpg" alt="SOLEN AUREA highlight detail" id="why-tab-img" loading="lazy" decoding="async" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 9: Expert Reviews Horizontal Snap Carousel -->
+      <section class="section-pad" aria-labelledby="reviews-title">
+        <div class="container">
+          <h2 class="section-heading block-anim" id="reviews-title">REVIEWS FROM THE EXPERTS</h2>
+          <div class="reviews-track block-anim" id="reviews-track"></div>
+          <div class="reviews-controls">
+            <button class="reviews-arrow" id="reviews-prev" aria-label="Previous reviews">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button class="reviews-arrow" id="reviews-next" aria-label="Next reviews">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+            <span id="reviews-counter">1 / 3</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 10: Downloads Strip -->
+      <section class="downloads-strip" aria-label="Product documentation downloads">
+        <div class="container">
+          <div class="downloads-grid">
+            <div class="download-item block-anim" style="--anim-delay:0s;">
+              <h4>USER GUIDE</h4>
+              <button class="download-link" data-download="user-guide">Download</button>
+            </div>
+            <div class="download-item block-anim" style="--anim-delay:0.08s;">
+              <h4>QUICK START GUIDE</h4>
+              <button class="download-link" data-download="quick-start">Download</button>
+            </div>
+            <div class="download-item block-anim" style="--anim-delay:0.16s;">
+              <h4>PRODUCT SHEET</h4>
+              <button class="download-link" data-download="product-sheet">Download</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 11: Newsletter Card -->
+      <section class="section-pad" aria-labelledby="newsletter-heading">
+        <div class="container">
+          <div class="newsletter-card block-anim">
+            <h2 id="newsletter-heading">SUBSCRIBE TO OUR EMAILS</h2>
+            <p>Be the first to know about limited acoustic editions, private listening sessions, and exclusive releases.</p>
+            <form class="newsletter-form" id="home-newsletter-form">
+              <input type="email" required placeholder="Enter email here" aria-label="Email address" />
+              <button type="submit" aria-label="Subscribe">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 12: Store Locator Map Banner (Non-overlapping stacked map on mobile) -->
+      <section class="store-banner" aria-labelledby="store-heading">
+        <div class="store-map-wrap">
+          <svg class="store-map-svg" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="1440" height="560" fill="#181614" />
+            <g stroke="#292622" stroke-width="1.5" fill="none">
+              <path d="M0 95 L1440 165 M0 230 L1440 190 M0 355 L1440 410 M0 470 L1440 445" />
+              <path d="M180 0 L130 560 M420 0 L470 560 M690 0 L640 560 M920 0 L980 560 M1180 0 L1140 560" />
+            </g>
+            <g stroke="#36312A" stroke-width="6" fill="none">
+              <path d="M0 300 C 420 260, 820 340, 1440 240" />
+              <path d="M760 0 C 740 190, 810 360, 750 560" />
+            </g>
+            <path d="M1080 0 C 1110 180, 1020 360, 1090 560" stroke="#232B30" stroke-width="34" fill="none" opacity="0.7" />
+            <g transform="translate(765, 250)">
+              <circle class="map-pin-pulse" r="34" fill="#D9B27C" />
+              <circle r="16" fill="#D9B27C" opacity="0.24" />
+              <path d="M0 -20 C -9 -20, -16 -13, -16 -4 C -16 7, 0 22, 0 22 C 0 22, 16 7, 16 -4 C 16 -13, 9 -20, 0 -20 Z" fill="#D9B27C" />
+              <circle cy="-4" r="5" fill="#1A120A" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="container">
+          <div class="store-card block-anim">
+            <h2 id="store-heading">OUR STORE</h2>
+            <div class="store-subhead">Address</div>
+            <p style="margin:0;color:var(--text-primary);">Bahnhofstrasse 42<br/>8001 Zurich, Switzerland</p>
+            <div class="store-subhead">Opening Hours</div>
+            <table class="store-hours">
+              <tr><td>Mon – Fri</td><td>09:00 – 20:00</td></tr>
+              <tr><td>Saturday</td><td>09:30 – 19:00</td></tr>
+              <tr><td>Sunday</td><td>11:00 – 17:00</td></tr>
+            </table>
+            <button class="btn btn-white btn-full" data-action="directions"><span>Get Directions</span></button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ====================================================================
+         VIEW 2: COLLECTION / SHOP PAGE
+         ==================================================================== -->
+    <section id="view-collection" class="view-page" aria-label="Headphones collection">
+      <div class="collection-banner">
+        <img src="assets/collection-banner.jpg" alt="SOLEN Headphones Collection" loading="lazy" decoding="async" />
+        <div class="container collection-banner-inner">
+          <h1>HEADPHONES</h1>
+        </div>
+      </div>
+
+      <div class="container">
+        <p class="collection-intro">
+          Bring reference-grade acoustic clarity wherever you travel. Engineered from solid anodized aluminium, custom titanium transducers, and breathable lambskin leather, every SOLEN instrument balances effortless comfort with tactile permanence.
+        </p>
+
+        <div class="collection-toolbar">
+          <div class="toolbar-left">
+            <button class="btn btn-gold" id="btn-toggle-filters" style="min-height:44px;padding:0 22px;">
+              <span>Filter</span>
+            </button>
+
+            <select class="toolbar-select" id="collection-sort" aria-label="Sort products">
+              <option value="featured">Sort by: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="battery">Battery Life</option>
+            </select>
+
+            <span id="collection-count" style="color:var(--text-muted);font-size:0.9rem;margin-left:6px;">6 products</span>
+          </div>
+
+          <div class="grid-toggle" aria-label="Grid layout columns">
+            <button class="grid-toggle-btn" data-grid-cols="2">2</button>
+            <button class="grid-toggle-btn is-active" data-grid-cols="3">3</button>
+            <button class="grid-toggle-btn" data-grid-cols="4">4</button>
+          </div>
+        </div>
+
+        <div class="filter-panel" id="filter-panel">
+          <div class="filter-group">
+            <span class="eyebrow" style="margin-right:6px;">Category:</span>
+            <button class="filter-chip is-active" data-filter-cat="all">All</button>
+            <button class="filter-chip" data-filter-cat="over-ear">Over-Ear</button>
+            <button class="filter-chip" data-filter-cat="in-ear">In-Ear</button>
+            <button class="filter-chip" data-filter-cat="accessory">Accessories</button>
+          </div>
+          <div class="filter-group">
+            <span class="eyebrow" style="margin-right:6px;">Noise Cancelling:</span>
+            <button class="filter-chip is-active" data-filter-anc="all">Any</button>
+            <button class="filter-chip" data-filter-anc="adaptive">Adaptive ANC</button>
+            <button class="filter-chip" data-filter-anc="hybrid">Hybrid / Active NC</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="collection-grid" data-cols="3"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         VIEW 3: PRODUCT DETAIL PAGE (PDP)
+         ==================================================================== -->
+    <section id="view-pdp" class="view-page" aria-label="Product details">
+      <div class="container pdp-top">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <button data-nav="home">Home</button>
+          <span>/</span>
+          <button data-nav="collection">Headphones</button>
+          <span>/</span>
+          <span id="pdp-crumb" style="color:var(--text-primary);">SOLEN AUREA</span>
+        </nav>
+
+        <div class="product-split">
+          <div>
+            <div class="product-gallery-stage" id="pdp-stage">
+              <img src="assets/aurea-black.jpg" alt="Product view" id="pdp-main-img" />
+            </div>
+            <div class="gallery-thumbs" id="pdp-thumbs"></div>
+          </div>
+
+          <div class="product-info-col">
+            <div class="product-vendor">SOLEN ACOUSTICS</div>
+            <h1 class="product-title" id="pdp-title">SOLEN AUREA</h1>
+            <p class="product-subtitle" id="pdp-subtitle"></p>
+            <div class="product-price" id="pdp-price">€899,00</div>
+
+            <div class="swatch-label">FINISH: <strong id="pdp-color-name">OBSIDIAN BLACK</strong></div>
+            <div class="swatch-row" id="pdp-swatches"></div>
+
+            <p id="pdp-description" style="color:var(--text-secondary);margin:0 0 24px;"></p>
+
+            <ul class="trust-list">
+              <li class="trust-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="9 14 4 9 9 4"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></svg>
+                <span>30-day home trial &amp; complimentary shipping</span>
+              </li>
+              <li class="trust-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>3-year international hardware warranty</span>
+              </li>
+            </ul>
+
+            <div class="stock-urgency">
+              <div class="stock-urgency-text" id="pdp-stock-text">HURRY, ONLY 7 ITEMS LEFT IN STOCK!</div>
+              <div class="stock-bar-track"><div class="stock-bar-fill"></div></div>
+            </div>
+
+            <div class="product-cta-stack">
+              <button class="btn btn-outline btn-full" id="pdp-add-cart"><span>Add to Cart</span></button>
+              <button class="btn btn-gold btn-full" id="pdp-buy-now"><span>Buy It Now</span></button>
+            </div>
+
+            <div class="payment-trust-row">
+              <span class="pay-chip">Stripe</span>
+              <span class="pay-chip">Apple Pay</span>
+              <span class="pay-chip">PayPal</span>
+              <span class="pay-chip">Visa</span>
+              <span class="pay-chip">Mastercard</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gold-strip dark-strip">
+        <div class="container">
+          <div class="gold-strip-eyebrow" style="color:var(--gold);">IN NUMBERS</div>
+          <div class="gold-strip-grid" id="pdp-numbers-grid"></div>
+        </div>
+      </div>
+
+      <div class="container section-pad">
+        <div class="accordion-wrap" id="pdp-accordions"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         VIEW 4: OUR STORY & CONTACT PAGE
+         ==================================================================== -->
+    <section id="view-story" class="view-page" aria-label="Our story and contact">
+      <div class="container">
+        <div class="story-hero">
+          <div class="eyebrow">SOLEN ACOUSTICS · ZURICH</div>
+          <h1>PRECISION BUILT TO OUTLAST TRENDS</h1>
+          <p style="max-width:620px;margin:0 auto;color:var(--text-secondary);">Founded by acoustic engineers and industrial sculptors, SOLEN creates heirloom listening instruments from honest metals, serviceable components, and timeless silhouettes.</p>
+        </div>
+
+        <div class="timeline-list">
+          <div class="timeline-node">
+            <div class="timeline-year">2019 · ACOUSTIC LAB</div>
+            <h3>The First Titanium Transducer</h3>
+            <p style="color:var(--text-secondary);">Our inaugural 40 mm titanium-coated dome was tuned inside an anechoic chamber in Zurich to preserve micro-dynamics at whisper volume.</p>
+          </div>
+          <div class="timeline-node">
+            <div class="timeline-year">2022 · MODULAR CRAFT</div>
+            <h3>Magnetic Cushions &amp; Serviceable Architecture</h3>
+            <p style="color:var(--text-secondary);">Every ear pad, headband liner, and cell in a SOLEN frame is engineered to be renewed after years of daily listening.</p>
+          </div>
+          <div class="timeline-node">
+            <div class="timeline-year">2026 · SOLEN AUREA</div>
+            <h3>Five Levels of Adaptive Silence</h3>
+            <p style="color:var(--text-secondary);">Our flagship pairs dual-core adaptive ANC with 38-hour battery endurance and lossless 24-bit USB-C playback.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid" id="contact-section">
+          <div>
+            <div class="eyebrow">CONCIERGE</div>
+            <h2 style="font-family:var(--font-display);font-size:2.1rem;text-transform:uppercase;margin:8px 0 16px;">GET IN TOUCH</h2>
+            <p style="color:var(--text-secondary);margin-bottom:24px;">Questions about private listening sessions, bespoke finishes, or international delivery? Our Zurich studio concierge replies within one business day.</p>
+            <p style="color:var(--text-primary);margin-bottom:6px;"><strong>Email:</strong> concierge@solen-acoustics.example</p>
+            <p style="color:var(--text-primary);margin-bottom:6px;"><strong>Flagship:</strong> Bahnhofstrasse 42, 8001 Zurich</p>
+            <p style="color:var(--text-secondary);"><strong>Hours:</strong> Mon–Sat, 09:00 – 20:00 CET</p>
+          </div>
+          <form id="contact-form">
+            <div class="form-field"><label for="c-name">Name</label><input id="c-name" type="text" required placeholder="Your full name" /></div>
+            <div class="form-field"><label for="c-email">Email</label><input id="c-email" type="email" required placeholder="you@domain.com" /></div>
+            <div class="form-field"><label for="c-msg">Message</label><textarea id="c-msg" rows="4" required placeholder="How can our acoustic specialists help?"></textarea></div>
+            <button type="submit" class="btn btn-gold"><span>Send Message</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SITE FOOTER
+         ==================================================================== -->
+    <footer class="site-footer" id="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand-logo" style="margin-bottom:16px;">
+              <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
+                <polygon points="18,3 32,11 32,25 18,33 4,25 4,11" stroke="#F4EFE6" stroke-width="2.2" />
+                <circle cx="18" cy="18" r="5.5" stroke="#D9B27C" stroke-width="2.2" />
+              </svg>
+              <span class="brand-wordmark">SOLEN</span>
+            </div>
+            <p style="color:var(--text-muted);font-size:0.9rem;max-width:260px;">Architectural wireless headphones engineered in Zurich for effortless silence and studio-grade clarity.</p>
+          </div>
+
+          <div class="footer-col">
+            <h4>OUR COMPANY</h4>
+            <div class="footer-links">
+              <button data-nav="story">About Us</button>
+              <button data-nav="story">Our Timeline</button>
+              <button data-nav="collection">Headphones</button>
+              <button data-nav="story">Contact Us</button>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>OUR POLICIES</h4>
+            <div class="footer-links">
+              <button data-action="toast" data-msg="30-day complimentary home trial &amp; free returns worldwide.">Shipping &amp; Returns</button>
+              <button data-action="toast" data-msg="3-year international warranty covers drivers, battery, and frame.">Warranty &amp; Care</button>
+              <button data-action="toast" data-msg="Zero tracking resale. Your data stays encrypted and private.">Privacy Policy</button>
+              <button data-action="toast" data-msg="Need help? Use Contact Us or email concierge@solen-acoustics.example.">FAQs</button>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>FOLLOW US</h4>
+            <div class="footer-socials">
+              <a class="rail-social" href="#footer" aria-label="Instagram">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>
+              </a>
+              <a class="rail-social" href="#footer" aria-label="X">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 3h3.3l-7.2 8.2L22.8 21h-6.6l-5.2-6.8L5 21H1.7l7.7-8.8L1.2 3H8l4.7 6.2L18.2 3z"/></svg>
+              </a>
+              <a class="rail-social" href="#footer" aria-label="YouTube">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><polygon points="10,9.5 16,12 10,14.5" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </div>
+            <p style="color:var(--text-muted);font-size:0.86rem;margin:0;">Follow our studio sessions &amp; acoustic notes.</p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div>© 2026 SOLEN Acoustics. All rights reserved.</div>
+          <div class="payment-trust-row" style="border:none;padding:0;">
+            <span class="pay-chip">Visa</span>
+            <span class="pay-chip">Mastercard</span>
+            <span class="pay-chip">Amex</span>
+            <span class="pay-chip">PayPal</span>
+            <span class="pay-chip">Apple Pay</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /.page-shell -->
+
+  <!-- PDP Sticky Bottom Buy Bar -->
+  <div class="sticky-buy-bar" id="pdp-sticky-bar">
+    <div class="sticky-buy-inner">
+      <div class="sticky-buy-prod">
+        <img src="assets/aurea-black.jpg" alt="" id="sticky-bar-img" />
+        <div>
+          <div style="font-family:var(--font-display);font-weight:700;letter-spacing:0.08em;text-transform:uppercase;font-size:0.88rem;" id="sticky-bar-title">SOLEN AUREA</div>
+          <div style="color:var(--gold);font-family:var(--font-display);font-size:0.86rem;" id="sticky-bar-price">€899,00</div>
+        </div>
+      </div>
+      <div class="sticky-buy-actions">
+        <select class="toolbar-select" id="sticky-bar-variant" aria-label="Select finish"></select>
+        <button class="btn btn-gold" id="sticky-bar-add" style="min-height:42px;padding:0 22px;"><span>Add to Cart</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       OVERLAY BACKDROP & DRAWERS / MODALS
+       ==================================================================== -->
+  <div class="overlay-backdrop" id="overlay-backdrop"></div>
+
+  <!-- Left Menu Drawer -->
+  <aside class="menu-drawer" id="menu-drawer" aria-label="Main navigation">
+    <div>
+      <div style="display:flex;align-items:center;justify-content:space-between;">
+        <span class="brand-wordmark" style="font-size:0.92rem;">SOLEN</span>
+        <button class="close-x-btn icon-btn" id="btn-close-menu" aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <nav class="menu-nav-list">
+        <button class="menu-nav-link" data-nav="home">Home <span>→</span></button>
+        <button class="menu-nav-link" data-nav="collection">Headphones <span>→</span></button>
+        <button class="menu-nav-link" data-action="open-pdp" data-product="aurea">SOLEN Aurea <span>→</span></button>
+        <button class="menu-nav-link" data-nav="story">Our Story <span>→</span></button>
+        <button class="menu-nav-link" data-nav="story">Contact Us <span>→</span></button>
+      </nav>
+    </div>
+
+    <div style="border-top:1px solid var(--border-subtle);padding-top:18px;display:flex;flex-direction:column;gap:14px;">
+      <button class="btn btn-gold btn-full" id="btn-drawer-newsletter" style="min-height:42px;font-size:0.74rem;">
+        <span>Get 10% Off · Newsletter</span>
+      </button>
+      <div>
+        <div class="eyebrow" style="margin-bottom:8px;">Currency</div>
+        <div class="drawer-currency-grid" id="drawer-currency-btns">
+          <button class="filter-chip is-active" data-currency="EUR">EUR €</button>
+          <button class="filter-chip" data-currency="USD">USD $</button>
+          <button class="filter-chip" data-currency="GBP">GBP £</button>
+          <button class="filter-chip" data-currency="JPY">JPY ¥</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Right Dual-Pane Cart Drawer -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart">
+    <div class="cart-upsell-pane">
+      <h3>YOU MAY ALSO LIKE</h3>
+      <div id="cart-upsells"></div>
+    </div>
+
+    <div class="cart-main-pane">
+      <div class="cart-head">
+        <div class="cart-head-top">
+          <h3>CART</h3>
+          <button class="close-x-btn icon-btn" id="btn-close-cart" aria-label="Close cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+        <div class="shipping-msg" id="shipping-msg">Spend <strong>€950,00</strong> more to unlock complimentary express courier.</div>
+        <div class="shipping-track"><div class="shipping-fill" id="shipping-fill" style="width:0%"></div></div>
+      </div>
+
+      <div class="cart-items">
+        <div id="cart-items"></div>
+        <!-- Mobile inline upsells (visible <= 1080px when left pane is hidden) -->
+        <div class="cart-mobile-upsells">
+          <div class="eyebrow" style="margin-bottom:10px;">You May Also Like</div>
+          <div class="cart-mobile-upsells-row" id="cart-mobile-upsells"></div>
+        </div>
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-tools-tabs">
+          <button class="cart-tool-btn" data-cart-tool="note">Note</button>
+          <button class="cart-tool-btn" data-cart-tool="shipping">Shipping</button>
+          <button class="cart-tool-btn" data-cart-tool="discount">Discount</button>
+        </div>
+
+        <div class="cart-tool-panel" id="cart-tool-note">
+          <input type="text" id="cart-note-input" placeholder="Add gift message or delivery instructions..." />
+        </div>
+        <div class="cart-tool-panel" id="cart-tool-shipping">
+          <input type="text" id="cart-zip-input" placeholder="Postal code (e.g. 8001)" />
+          <button class="btn btn-outline" id="btn-calc-ship" style="min-height:36px;padding:0 14px;font-size:0.72rem;"><span>Estimate</span></button>
+        </div>
+        <div class="cart-tool-panel" id="cart-tool-discount">
+          <input type="text" id="cart-promo-input" placeholder="Try code SOLEN10 for 10% off" />
+          <button class="btn btn-gold" id="btn-apply-promo" style="min-height:36px;padding:0 16px;font-size:0.72rem;"><span>Apply</span></button>
+        </div>
+
+        <div class="cart-discount-tag" id="cart-discount-row" style="display:none;">
+          <span>Code SOLEN10 (10% off)</span>
+          <strong id="cart-discount-amount">-€0,00</strong>
+        </div>
+
+        <div class="cart-note-muted">Taxes, duties, and complimentary courier calculated at checkout.</div>
+        <button class="btn btn-gold btn-full" id="btn-checkout"><span>Check Out — <span id="cart-checkout-total">€0,00</span></span></button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Newsletter 10% Off Modal -->
+  <div class="modal-dialog modal-light" id="newsletter-modal" role="dialog" aria-modal="true" aria-labelledby="nl-modal-title">
+    <button class="modal-close close-x-btn" data-close-modal aria-label="Close newsletter modal">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="eyebrow" style="color:var(--text-dark-muted);margin-bottom:8px;">FIRST TIMER?</div>
+    <h2 id="nl-modal-title" style="font-family:var(--font-display);font-size:1.75rem;text-transform:uppercase;margin:0 0 12px;line-height:1.15;">SIGN UP AND GET 10% OFF YOUR FIRST ORDER</h2>
+    <p style="color:var(--text-dark-muted);font-size:0.94rem;margin:0 0 22px;">Receive code <strong>SOLEN10</strong> immediately plus private invitations to limited hardware drops.</p>
+    <form id="modal-newsletter-form" style="display:flex;flex-direction:column;gap:12px;">
+      <input type="email" required placeholder="Enter your email address" style="height:48px;border-radius:40px;border:1.5px solid rgba(26,18,10,0.22);padding:0 20px;background:#fff;color:var(--text-dark);outline:none;" />
+      <button type="submit" class="btn btn-dark btn-full"><span>Subscribe &amp; Unlock 10% Off</span></button>
+    </form>
+  </div>
+
+  <!-- Express Checkout Modal -->
+  <div class="modal-dialog modal-dark" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="co-modal-title">
+    <button class="modal-close close-x-btn" data-close-modal aria-label="Close checkout">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="eyebrow" style="color:var(--gold);margin-bottom:6px;">EXPRESS CHECKOUT</div>
+    <h2 id="co-modal-title" style="font-family:var(--font-display);font-size:1.6rem;text-transform:uppercase;margin:0 0 16px;">ORDER SUMMARY</h2>
+    <div id="checkout-summary" style="border-block:1px solid var(--border-subtle);padding-block:14px;margin-bottom:16px;font-size:0.92rem;"></div>
+    <form id="checkout-form">
+      <div class="form-field"><label for="co-email">Email</label><input id="co-email" type="email" required placeholder="alex@example.com" /></div>
+      <div class="form-field"><label for="co-address">Shipping Address</label><input id="co-address" type="text" required placeholder="Street, City, Country" /></div>
+      <button type="submit" class="btn btn-gold btn-full"><span>Complete Demo Order</span></button>
+    </form>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
